@@ -8,7 +8,7 @@
 	<name>OTA2.0 Native Utilities Application Bundle</name>
 
 	<properties>
-		<javafx.version>17.0.2</javafx.version>
+		<javafx.version>17.0.10</javafx.version>
 	</properties>
 
 	<dependencies>
